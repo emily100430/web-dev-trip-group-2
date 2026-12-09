@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
     <style>
       body {
-        background-image: linear-gradient(red, orange, yellow, green, blue, purple);
+        background-image: linear-gradient(rgb(31, 23, 23), orange, rgb(153, 153, 35), rgb(39, 49, 39), blue, rgb(31, 29, 31));
       }
       h1 {
         font-family: "Chewy", system-ui;
@@ -24,8 +24,8 @@
         font-size: 40px;
       }
       h1:hover {
-        background-color: white;
-        color: black;
+        background-color: rgb(0, 0, 0);
+        color: rgb(255, 0, 0);
       }
       p {
         font-size: 30px;
@@ -39,17 +39,23 @@
         width: 40%;
         padding: 30px;
         border: solid;  
-        border-image: linear-gradient(to top, red, orange, yellow, green, blue, purple) 1 / 5px;
+        border-image: linear-gradient(to top, rgb(0, 0, 0), rgb(146, 102, 20), rgb(204, 204, 24), rgb(46, 52, 46), rgb(48, 48, 149), purple) 1 / 5px;
         transition: all 1s ease-in-out;
       }
       .lag:hover, .ps199:hover {
-        outline: 10px solid white;
+        outline: 10px solid rgb(76, 11, 11);
         transform: scale(120%) rotate(0deg);
       }
 
       img {
         width: 40%;
         border-radius: 10px;
+      }
+      .lag{
+        background-color: rgb(186, 89, 105);
+      }
+      .ps199{
+        background-color: red
       }
     </style>
   </head>
@@ -59,7 +65,7 @@
     <div class="us">
       <div class="lag">
         <h2>LaGuardia Student</h2>
-        <p><b>First Name: </b> <br>Jocelyn</p>
+        <p><b>First Name: </b> <br> Emily </p>
         <p><b>Favorite Subject: </b><br>Web Development</p>
         <center>
           <img
@@ -79,18 +85,21 @@
       </div>
       <div class="ps199">
         <h2>PS 199 Student</h2>
-        <p><b>First Name: </b><br> ****Name**** </p>
-        <p><b>Favorite Subject: </b><br> ****Subject****</p>
+        <p><b>First Name: </b><br> johnan, nataniel </p>
+        <p><b>Favorite Subject: </b><br> PE</p>
         <center>
-          <img src="" />
+          <img src="https://cdn.britannica.com/64/114964-050-FBFDAB83/High-school-girls-class-football-education.jpg" />
         </center>
-        <p><b>Favorite Movie: </b><br> ****Movie****</p>
+        <p><b>Favorite Movie: </b><br> the main event, house hold 1</p>
         <center>
-          <img src="" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/7/77/The_Main_Event_%282020_film%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" />
+          <img src="https://www.tvguide.com/a/img/resize/3acc92c41d6831bbff0730759fed725185b12c7e/catalog/provider/2/2/2-d08e78da9e6375ca6ac55b46f41740b0.jpg?auto=webp&fit=crop&height=272&quality=70&width=184"
         </center>
-        <p><b>Favorite Book: </b><br> ****Book****</p>
+        <p><b>Favorite Book: </b><br> 1984,animal farm,bad guys2</p>
         <center>
-          <img src="" />
+          <img src="https://media.newyorker.com/photos/600b1c3fc2d8e97988b833af/master/w_2560%2Cc_limit/Rosen-1984.jpg" />
+          <img src="https://images3.penguinrandomhouse.com/cover/9780452284241" >
+          <img src="https://www.slugmag.com/wp/wp-content/uploads/2025/08/the-bad-guys-2.webp"
         </center>
       </div>
     </div>
